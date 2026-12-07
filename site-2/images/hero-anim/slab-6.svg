@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1136" height="213" viewBox="0 0 1136 213" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 56">
+<path id="Rectangle 214" d="M0 0H568V213L0 99L0 0Z" fill="white"/>
+<path id="Rectangle 215" d="M568 0H1136V92.5L568 213V0Z" fill="url(#paint0_linear_0_51)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_51" x1="568" y1="106.5" x2="1136" y2="106.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F2F2F2"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+</defs>
+</svg>
